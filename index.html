@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 — 벼리</title>
+<meta name="description" content="벼리 앱 개인정보처리방침. 벼리는 개인정보를 수집하지 않습니다.">
+<style>
+  :root{
+    --orange:#FF7A18; --yellow:#FFC93C; --ground:#12141b; --panel:#1f232e;
+    --ink:#eae7df; --muted:#9b968a; --line:#2b303c;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--ground); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    line-height:1.75; font-size:16px;
+  }
+  .wrap{max-width:720px; margin:0 auto; padding:48px 20px 96px}
+  header{display:flex; align-items:center; gap:12px; margin-bottom:8px}
+  .mark{width:38px; height:38px; border-radius:11px; background:var(--orange);
+        display:flex; align-items:center; justify-content:center; flex:none}
+  h1{font-size:26px; margin:0; letter-spacing:-.02em}
+  .sub{color:var(--muted); font-size:14px; margin:6px 0 0}
+  .rule{height:2px; width:44px; background:var(--orange); border-radius:2px; margin:24px 0 32px}
+  .lead{background:var(--panel); border:1px solid var(--line); border-radius:12px;
+        padding:18px 20px; font-size:17px}
+  .lead b{color:var(--yellow)}
+  h2{font-size:17px; margin:40px 0 10px; color:var(--ink)}
+  h2 .n{color:var(--orange); font-family:ui-monospace,monospace; font-size:14px; margin-right:8px}
+  p{margin:10px 0; color:#ded8ca}
+  ul{padding-left:20px; color:#ded8ca}
+  li{margin:6px 0}
+  table{width:100%; border-collapse:collapse; margin:14px 0; font-size:15px}
+  th,td{text-align:left; padding:10px 12px; border-bottom:1px solid var(--line)}
+  th{color:var(--muted); font-weight:600; font-size:13px}
+  code{background:#262b38; padding:2px 6px; border-radius:5px; font-size:14px}
+  a{color:var(--yellow)}
+  footer{margin-top:56px; padding-top:20px; border-top:1px solid var(--line);
+         color:var(--muted); font-size:13px}
+  @media (max-width:520px){ .wrap{padding:32px 16px 64px} h1{font-size:22px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="mark">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 2 A10 10 0 1 1 12 22 A7 7 0 1 0 12 8 A4 4 0 1 1 12 16"
+              stroke="#FFC93C" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+    </span>
+    <div>
+      <h1>개인정보처리방침</h1>
+      <p class="sub">벼리 (Byeori) · 시행일 2026년 7월 15일</p>
+    </div>
+  </header>
+
+  <div class="rule"></div>
+
+  <div class="lead">
+    <b>벼리는 개인정보를 수집하지 않습니다.</b><br>
+    계정도, 로그인도, 광고도, 분석 도구도 없습니다.
+  </div>
+
+  <h2><span class="n">01</span>수집하는 개인정보</h2>
+  <p><b>없습니다.</b> 이름·이메일·전화번호·생년월일·위치·연락처·사진 등 어떠한 개인정보도 수집하지 않습니다.
+     회원가입이나 로그인 절차 자체가 없습니다.</p>
+
+  <h2><span class="n">02</span>기기에 저장되는 정보</h2>
+  <p>게임 진행상황(발견한 단서, 방문한 장소, 나눈 대화 등)은 <b>이용자의 기기 안에만</b> 저장됩니다.</p>
+  <ul>
+    <li>이 정보는 <b>기기 밖으로 전송되지 않습니다.</b></li>
+    <li>개발자를 포함해 <b>누구도 열람할 수 없습니다.</b></li>
+    <li><b>앱을 삭제하면 함께 삭제됩니다.</b></li>
+    <li>앱 내 ‘처음부터 다시’를 누르면 해당 게임의 진행상황이 즉시 삭제됩니다.</li>
+  </ul>
+  <p>이 정보에는 개인을 식별할 수 있는 내용이 포함되지 않습니다.</p>
+
+  <h2><span class="n">03</span>제3자 제공 및 위탁</h2>
+  <p><b>없습니다.</b> 광고 네트워크, 분석 도구, 크래시 리포팅, 소셜 로그인 등
+     제3자 SDK가 일절 포함돼 있지 않습니다.</p>
+
+  <h2><span class="n">04</span>네트워크 통신</h2>
+  <p>벼리는 <b>인터넷 연결 없이 동작합니다.</b> 앱은 어떠한 서버와도 통신하지 않습니다.
+     앱에 인터넷 권한이 포함돼 있으나 이는 앱 개발 프레임워크의 기본값이며 실제로 사용되지 않습니다.</p>
+
+  <h2><span class="n">05</span>앱이 사용하는 권한</h2>
+  <table>
+    <tr><th>권한</th><th>용도</th></tr>
+    <tr><td><code>VIBRATE</code></td><td>단서 발견·추리 성공 시 촉각 피드백</td></tr>
+    <tr><td><code>INTERNET</code></td><td>현재 사용하지 않음 (프레임워크 기본값)</td></tr>
+  </table>
+
+  <h2><span class="n">06</span>아동의 개인정보</h2>
+  <p>벼리는 개인정보를 수집하지 않으므로 아동의 개인정보 또한 수집하지 않습니다.
+     다만 게임 내용에 <b>살인 사건을 다루는 시나리오가 포함</b>되어 있어, 연령 등급을 확인하신 뒤 이용하시기 바랍니다.</p>
+
+  <h2><span class="n">07</span>이용자의 권리</h2>
+  <p>수집하는 개인정보가 없으므로 열람·정정·삭제를 요청할 대상이 존재하지 않습니다.
+     기기에 저장된 게임 진행상황은 <b>앱 삭제</b> 또는 <b>앱 내 ‘처음부터 다시’</b>로 언제든 직접 삭제하실 수 있습니다.</p>
+
+  <h2><span class="n">08</span>방침 변경</h2>
+  <p>향후 기능 추가(예: 계정 로그인, AI 기반 시나리오)로 개인정보 처리 내용이 달라질 경우,
+     변경 내용과 시행일을 이 문서에 명시하고 앱 업데이트를 통해 사전에 안내합니다.</p>
+
+  <h2><span class="n">09</span>문의</h2>
+  <p>개인정보 관련 문의: <a href="mailto:byeori.app@gmail.com">byeori.app@gmail.com</a></p>
+
+  <footer>
+    벼리 (Byeori) · 최종 수정 2026-07-15
+  </footer>
+
+</div>
+</body>
+</html>
