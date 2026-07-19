@@ -2,8 +2,10 @@
 
 안드로이드 앱 **벼리(Byeori)** 의 개인정보처리방침을 게시하는 저장소입니다.
 
-- 공개 주소: https://anniha1002.github.io/byeori-privacy/
+- 공개 주소: https://annieha1002.github.io/byeori-privacy/
 - 이 주소를 Google Play Console 의 **개인정보처리방침 URL** 항목에 제출합니다.
+- 계정 삭제 안내: https://annieha1002.github.io/byeori-privacy/delete-account.html
+  (Play Console **데이터 보안 양식의 '삭제 요청 URL'** 에 제출)
 
 ## 왜 저장소가 따로 있나
 
@@ -16,5 +18,8 @@
 `index.html` 을 고치고 push 하면 몇 분 뒤 반영됩니다.
 
 앱의 개인정보 처리 내용이 바뀌면(예: 계정 로그인, AI 시나리오 도입) **반드시 이 문서를 먼저 갱신**하고,
-Play Console 의 **데이터 보안 양식**도 같이 고쳐야 합니다. 현재 앱은 네트워크 통신이 없어
-"수집 안 함" 으로 신고돼 있습니다.
+Play Console 의 **데이터 보안 양식**도 같이 고쳐야 합니다.
+
+**2026-07 갱신 — 계정 로그인(Google·카카오) 도입.** 게스트는 여전히 수집 0이지만, 로그인 시
+계정 식별자·이메일(Google만)·프로필을 처리한다. 따라서 데이터 보안 양식은 **"수집함(계정 정보)"** 으로
+제출해야 하며, 이 방침(index.html)과 항목·목적이 일치해야 한다.
